@@ -1,0 +1,27 @@
+using System;
+public class Panda
+{
+    public string Name { get; set; }
+    public Panda(){}
+    public Panda(string name)
+    {
+        Name = name;
+    }
+
+    public override string ToString()
+    {
+        return Name;
+    }
+}
+
+public class Program
+{
+    public static void Main()
+    {
+        Panda p1 = new Panda { Name = "Petey"};
+        Panda p2 = new Panda("Po");
+
+        Console.WriteLine(p1.ToString());     // Petey
+        Console.WriteLine(p2.ToString());     // Po
+    }
+}
